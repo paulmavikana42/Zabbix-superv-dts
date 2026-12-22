@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Importe le template Zabbix du dossier zabbix/templates via l'API Zabbix 7.0.
-#
+
 # STATUT : NON TESTE. Validez sur une instance de test avant usage.
 # Prerequis : curl, jq ; fichier secrets.env renseigne a la racine du depot.
 set -euo pipefail
